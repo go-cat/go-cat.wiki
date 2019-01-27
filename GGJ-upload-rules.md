@@ -1,0 +1,1 @@
+https://globalgamejam.org/news/upload-your-game
