@@ -1,0 +1,1 @@
+change author name/mail: https://help.github.com/articles/changing-author-info/
